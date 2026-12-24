@@ -3,7 +3,8 @@ title: "Manifold Microchannel Thermal Optimization"
 message: "If you use this repository, please cite it as follows."
 type: software
 authors:
-  - name: "AlanAkillove"
+  - family-names: Zheng
+    given-names: Jianqiu
 version: "0.1.0"
 date-released: "2026-09-12"
 repository-code: "https://github.com/AlanAkillove/Manifold-Microchannel-Thermal-Optimization"
